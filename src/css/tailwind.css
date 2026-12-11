@@ -249,30 +249,6 @@
     @apply block h-auto w-full;
   }
 
-  /* Theme-matched portrait variants; mirrors the token cascade (dark default,
-     light via data-theme, OS preference as the no-JS fallback). */
-  .portrait-frame .theme-light {
-    display: none;
-  }
-
-  :root[data-theme='light'] .portrait-frame .theme-dark {
-    display: none;
-  }
-
-  :root[data-theme='light'] .portrait-frame .theme-light {
-    display: block;
-  }
-
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme]) .portrait-frame .theme-dark {
-      display: none;
-    }
-
-    :root:not([data-theme]) .portrait-frame .theme-light {
-      display: block;
-    }
-  }
-
   /* Header background. Tailwind's bg-bg/90 can't alpha a var() token, so
      the translucent-blur treatment lives here, with an opaque fallback. */
   #site-header {
