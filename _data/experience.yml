@@ -1,12 +1,50 @@
-# Work history, newest first. `highlights` are markdown. Content unchanged.
+# Work history, newest first. `highlights` are markdown.
 - role: Senior Software Engineer / Architect
   company: JBS.dev
   start: "2021"
   end: Present
   summary: >-
-    Consulting across architecture, backend, DevOps, and data engineering —
-    with a focus on cloud-first, secure, and reliable systems.
+    Lead solution architecture, software development, DevOps, and data
+    engineering for secure, reliable cloud-native financial and energy
+    platforms, including a bank's credit card platform offering both secured
+    and unsecured cards.
   highlights:
+    - >-
+      Led architecture and delivery of a **major credit card platform
+      modernization in just a few months**, relying heavily on **agentic
+      development** and **disciplined software engineering practices**. Used
+      Java, Spring Boot, and Azure Kubernetes Service (AKS) to replace tightly
+      coupled legacy integrations with independently deployable, domain-aligned
+      microservices, domain-owned data, real-time APIs, and API composition
+      layers that keep business rules within their owning domains.
+    - >-
+      Designed **event-driven integration and incremental legacy migration**
+      with Azure Event Hubs and Debezium change data capture. Combined
+      per-entity ordering, transactional outboxes, idempotent consumers, durable
+      checkpoints, and archived events to support reliable processing, backfills,
+      recovery, and coexistence of legacy and cloud workloads.
+    - >-
+      Established **secure service-to-service communication** through API
+      Management, private networking, Istio service-mesh mutual TLS, workload
+      identities, role-based authorization, and Key Vault. Incorporated
+      tokenization and client-side encryption to protect sensitive data.
+    - >-
+      Delivered **cloud-native financial data platforms** using Azure Data
+      Factory, Azure Functions, .NET microservices, SQL Server, and domain-owned
+      Azure SQL storage, with Elasticsearch search indexes and Blob Storage
+      archives for recovery and audit evidence.
+    - >-
+      Modernized **partner authentication, data exchange, and rewards
+      processing**, designing initial and delta file schemas, SFTP delivery,
+      QA/export workflows, and API/webhook integrations. Replaced legacy
+      warehouse tracking and rewards, transaction, token, and account workflows
+      with orchestrated ADF pipelines and microservices-managed SQL flows.
+    - >-
+      Automated **Azure infrastructure and production delivery** with reusable
+      Bicep templates, CI/CD pipelines, versioned database migrations, and
+      post-deployment verification. Combined environment isolation, gateway
+      routing, and deployment hardening with centralized telemetry, monitoring,
+      reconciliation, and replay tooling for reliable distributed workflows.
     - >-
       Delivered major features for an **energy-sector sustainability platform**,
       including emissions tracking, goal modeling, and IoT-driven energy data.
@@ -51,9 +89,13 @@
     - .NET / Azure Functions
     - TypeScript / Node.js
     - AWS ECS
+    - Azure Kubernetes Service
+    - Istio
+    - Azure Event Hubs
+    - Debezium CDC
     - Azure Bicep
     - PostgreSQL
-    - SQL Server
+    - SQL Server / Azure SQL
     - Azure Data Factory
     - API Management
     - CI/CD
