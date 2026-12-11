@@ -1,4 +1,20 @@
-# High-impact contributions — card grid. `body` is markdown. Content unchanged.
+# High-impact contributions — card grid. `body` is markdown.
+- title: Credit Card Platform Modernization
+  stack: Java / Spring Boot • Azure Kubernetes Service • Istio • Azure Event Hubs • Debezium CDC • Azure SQL • Bicep
+  body: >-
+    At **JBS.dev**, led architecture and delivery of a **major modernization of
+    a bank's credit card platform offering both secured and unsecured cards**,
+    completed **in just a few months** through extensive **agentic development
+    and disciplined software engineering practices**. Replaced tightly coupled
+    legacy integrations with independently deployable Java/Spring Boot
+    microservices on **Azure Kubernetes Service**, with domain-owned data and
+    real-time APIs. Designed reliable event processing with **Azure Event
+    Hubs**, transactional outboxes, and idempotent consumers, plus **Debezium
+    change data capture** for incremental migration. Established private
+    networking, **Istio mutual TLS**, workload identities, and sensitive-data
+    protection, supported by automated infrastructure, release verification,
+    and centralized telemetry.
+
 - title: Savings Bond Valuation & Verification (SBVV)
   stack: C# / .NET Azure Functions • Angular • Azure SQL • ARM • FedRAMP High
   body: >-
